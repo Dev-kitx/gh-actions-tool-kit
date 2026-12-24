@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+
+## [v0.3.1] - 2026-12-24
+
+### 📌 Other Changes
+
+- update dependencies and GitHub Actions, regenerate uv.lock (#39) ([bb7c51b](https://github.com/Dev-kitx/gh-actions-tool-kit/commit/bb7c51b2b83834e953dfe9921ac4662aeea0e101)) by @aakashbasa
+
 ## [v0.3.0] - 2026-08-15
 
 ### ✨ Features
